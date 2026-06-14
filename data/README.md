@@ -36,4 +36,5 @@ https://www.data.gov.uk/dataset/076cef76-337c-4e5f-8123-ef660e53a836/uk-gridded-
 
 Place it in the `data/` folder.
 
-## Running the script
+Note: The raster is not included in this repository due to size and licensing.
+
