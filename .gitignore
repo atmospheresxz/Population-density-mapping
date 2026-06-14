@@ -1,0 +1,18 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Data (large files not tracked)
+data/*.tif
+data/*.tiff
+data/*.zip
+data/*.img
+data/*.bil
+
+# Outputs (generated, not tracked)
+outputs/
